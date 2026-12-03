@@ -54,6 +54,5 @@ test = [
   "mock",
   "black",
   "pre-commit",
-  "Werkzeug<3",
   "bdkpython==0.32.1"
 ]
